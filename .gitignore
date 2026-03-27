@@ -1,0 +1,17 @@
+# Ignore all files and folders by default, except those listed below
+*
+!/.gitignore
+!/src
+!/tests
+
+# Ignore build output and intermediate files for .NET Core projects
+/bin/
+/obj/
+
+# Ignore test results and temporary files generated during testing
+/testResults/
+/temp/
+
+# Ignore NuGet packages and dependencies
+/packages/
+*.nupkg
